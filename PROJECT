@@ -1,0 +1,43 @@
+# IoT-Based Smart Environment Monitoring & Automatic Motion Detection System
+
+#Project Overview
+This project is intended to combine environmental monitoring with automatic motion detection using electronic sensors and a microcontroller.
+
+The hardware photo currently included in this repository shows a motion-sensor module, connecting wires, a prototyping board, and a battery. The exact microcontroller, environmental sensor, and connectivity method will be documented after the hardware is confirmed.
+
+#Objectives
+- Detect movement using a PIR motion sensor.
+- Monitor environmental parameters such as temperature and humidity when the required environmental sensor is integrated.
+- Use a suitable microcontroller to process sensor readings.
+- Add IoT connectivity and remote monitoring when a Wi-Fi-capable controller and software are configured.
+
+#Hardware
+#Identified in the current project photo
+- PIR motion sensor module
+- Prototyping board
+- Jumper wires
+- Battery
+
+#To be confirmed
+- Microcontroller board (for example, Arduino, ESP8266, or ESP32)
+- Environmental sensor (for example, DHT11 or DHT22)
+- Wi-Fi / IoT platform, if used
+
+#Software
+The program and platform details will be added after the exact controller and sensors are confirmed. The code must match the actual hardware connections; do not upload an untested sketch as working project code.
+
+## Repository Structure
+text
+IoT-Smart-Environment-Monitoring/
+README.md
+images
+hardware-project.webp
+
+## Project Status
+Hardware prototype documentation started. Controller identification, environmental sensor integration, verified source code, and IoT connectivity details are pending confirmation.
+
+## How to Run
+Instructions will be added after the microcontroller and sensor models are confirmed and the code is tested on the actual circuit.
+
+By-
+Shristi Baid , Vansh Dubey , Utkarsh Dewangan , Vaibhav Sahu , Mohammad Aasim
